@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+}
+body {
+    font-family: "Miniver", sans-serif;
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+header {
+    padding: 20px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f3961c;
+}
+
+
+.hero {
+    background-color: #3b141c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 100px;
+    height: calc(100vh - 80px);
+}
+
+.content {
+    max-width: 50%;
+}
+
+.cursive-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5rem;
+    color: #e67e22; 
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.description {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s;
+}
+
+.btn-primary {
+    background-color: #e67e22;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #e67e22;
+    border: 2px solid #e67e22;
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+
+.image-container {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.image-container img {
+    max-width: 120%; 
+    filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+}
+
+
+
+@media (max-width: 1024px) {
+    header {
+        padding: 20px 30px;
+    }
+
+    .hero {
+        padding: 40px 50px;
+    }
+
+    .cursive-title {
+        font-size: 3.5rem;
+    }
+}
+
+
+@media (max-width: 768px) {
+    body {
+        overflow-y: auto; 
+        height: auto;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        height: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .content {
+        max-width: 100%;
+        margin-top: 20px;
+    }
+
+    .cursive-title {
+        font-size: 2.8rem;
+    }
+
+    .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .description {
+        font-size: 0.9rem;
+        margin-bottom: 30px;
+    }
+
+    .buttons {
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn {
+        width: 100%; 
+        text-align: center;
+    }
+
+    .image-container {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .image-container img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .cursive-title {
+        font-size: 2.2rem;
+    }
+    
+    header {
+        padding: 15px;
+    }
+
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    background-color: #3b1414; 
+    padding: 15px 50px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.95rem;
+}
+
+
+.menu-container {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.menu-header h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #3b1414;
+    letter-spacing: 1px;
+}
+
+.underline {
+    width: 180px;
+    height: 8px;
+    background-color: #e79c2a;
+    margin: 5px auto 40px auto;
+}
+
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+}
+
+
+.card {
+    background-color: #3b1414;
+    border-radius: 35px; 
+    padding: 30px 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: auto;
+    height: 140px;
+    margin-bottom: 15px;
+    object-fit: contain;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.85rem;
+    font-weight: 300;
+    line-height: 1.4;
+    margin-bottom: 25px;
+    height: 50px; 
+}
+
+
+.card-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-orange, .btn-orange-dark {
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: white;
+    transition: filter 0.3s;
+}
+
+.btn-orange {
+    background-color: #f3961c; 
+}
+
+.btn-orange-dark {
+    background-color: #f3961c; 
+}
+
+.btn-orange:hover, .btn-orange-dark:hover {
+    filter: brightness(1.1);
+}
+
+
+@media (max-width: 992px) {
+    .menu-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .menu-grid { grid-template-columns: 1fr; }
+}
+
+        .gallery-card {
+            padding: 0 !important; 
+            overflow: hidden;
+            height: 250px; 
+            gap: 20px;
+        }
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            margin-bottom: 0 !important;
+            object-fit: cover; 
+            border-radius: 35p
+            
+        }
